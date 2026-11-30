@@ -482,6 +482,28 @@ html.fest-karthika .fcard .diya.on{opacity:1;filter:drop-shadow(0 0 10px #FFC233
 html.fest-karthika .fcard .diya.on .flame{animation:ignite .5s ease-out,flick 1.2s ease-in-out .5s infinite alternate}
 @keyframes ignite{from{transform:scale(.1);opacity:0}60%{transform:scale(1.25);opacity:1}to{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){html.fest-karthika .fcard .diya.on .flame{animation:none}}
+/* Christmas look: pine-and-berry garland on top, an Indian Christmas evening at the foot of the header (Goan church, Kerala paper stars, lit tree, star kolam), star lanterns in the greeting card */
+html.fest-christmas .toran{height:36px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2248%22%20height%3D%2236%22%20viewBox%3D%220%200%2048%2036%22%3E%3Cpath%20d%3D%22M0%204%20Q24%2020%2048%204%22%20fill%3D%22none%22%20stroke%3D%22%231E6E45%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M0%204%20Q24%2020%2048%204%22%20fill%3D%22none%22%20stroke%3D%22%232FA35A%22%20stroke-width%3D%223.5%22%20stroke-dasharray%3D%222%203%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2%202%20Q24%2016%2046%202%22%20fill%3D%22none%22%20stroke%3D%22%23E8B33A%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224%203%22%2F%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2211%22%20r%3D%222.2%22%20fill%3D%22%23E8304E%22%2F%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2213%22%20r%3D%222%22%20fill%3D%22%23C2185B%22%2F%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2211%22%20r%3D%222.2%22%20fill%3D%22%23E8304E%22%2F%3E%3Cpath%20d%3D%22M24%2012%20V22%22%20stroke%3D%22%23E8B33A%22%20stroke-width%3D%221%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2227%22%20r%3D%225.5%22%20fill%3D%22%23E8B33A%22%2F%3E%3Crect%20x%3D%2222%22%20y%3D%2220%22%20width%3D%224%22%20height%3D%223%22%20fill%3D%22%23C98A2A%22%2F%3E%3Ccircle%20cx%3D%2222.3%22%20cy%3D%2225.3%22%20r%3D%221.6%22%20fill%3D%22%23FFF6D0%22%2F%3E%3C%2Fsvg%3E") 0 0/44px 33px repeat-x;filter:drop-shadow(0 2px 2px rgba(10,40,20,.3))}
+html.fest-christmas .toran::after{display:none}
+html.fest-christmas .kscene{display:block;position:relative;height:clamp(140px,28.75vw,400px);margin-top:-6px}
+html.fest-christmas{--festdot:rgba(30,110,69,.10)}
+html.fest-christmas .fcard{background:radial-gradient(130% 95% at 50% 115%,#E8304E 0,#A3164A 26%,#14532D 62%,#0B2340 100%);box-shadow:0 18px 40px rgba(10,50,30,.35),inset 0 0 0 2px rgba(232,179,58,.65)}
+html.fest-christmas .fcard #festTitle,html.fest-christmas .fwmsg b{background-image:linear-gradient(90deg,#FFD54F,#FFFFFF,#FF8FA8,#FFD54F)}
+html.fest-christmas .fcard .feye{color:#FFE08A}
+html.fest-christmas .fdrop{color:#FFF0C8}
+html.fest-christmas .fwdim{background:radial-gradient(80% 60% at 50% 42%,rgba(8,40,30,.45),rgba(5,10,30,.62))}
+html.fest-christmas .launchband{background:linear-gradient(90deg,#F2C75C,#FFE9A8 25%,#F9C2CF 50%,#FFE9A8 75%,#F2C75C);background-size:200% 100%}
+html.fest-christmas .gchip.grab{background:linear-gradient(90deg,#E8B33A,#C2185B,#1E6E45);color:#fff}
+html.fest-christmas .drang svg{animation-duration:240s}
+/* Christmas: the card's paper stars start dark; "Light the stars" lights them one by one */
+html.fest-christmas .fcard .diya:not(.on) .flame,html.fest-christmas .fcard .diya:not(.on) .glow{display:none}
+html.fest-christmas .fcard .diya{opacity:.8;transition:opacity .4s,filter .6s}
+html.fest-christmas .fcard .diya .paper{transform-box:fill-box;transform-origin:50% 0;animation:sway 3.6s ease-in-out infinite alternate}
+html.fest-christmas .fcard .diya .flame{transform-origin:32px 34px;animation:none}
+html.fest-christmas .fcard .diya.on{opacity:1;filter:drop-shadow(0 0 10px #FFD54F) drop-shadow(0 0 22px rgba(255,120,150,.6))}
+html.fest-christmas .fcard .diya.on .flame{animation:ignite .5s ease-out,tw2 1.6s ease-in-out .5s infinite alternate}
+@keyframes tw2{from{opacity:.75}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){html.fest-christmas .fcard .diya.on .flame,html.fest-christmas .fcard .diya .paper{animation:none}}
 .mast{background:radial-gradient(120% 90% at 75% 30%,#FFFDF7 0%,#FBF3E2 50%,#F3E5C8 100%);color:#5A0A26}
 .mast::before{opacity:.10;background-image:radial-gradient(circle at 10px 10px,#B4871C 1.2px,transparent 1.5px)}
 .mast .gold{background:linear-gradient(100deg,#7E0F38 0%,#A3164A 35%,#A8741A 60%,#7E0F38 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -526,7 +548,7 @@ html.fest-karthika .fcard .diya.on .flame{animation:ignite .5s ease-out,flick 1.
     </div>
   </div>
   </div>
-  <div class="kscene" aria-hidden="true"><img src="img/karthika.svg" alt="" width="1200" height="345" decoding="async"></div>
+  <div class="kscene" aria-hidden="true"><img alt="" width="1200" height="345" decoding="async"></div>
   <div class="zari"></div>
 </header>
 <div class="bar">
@@ -663,11 +685,11 @@ const SHOP = {
   shipping: "Shipping charges extra.",  // shown in the policy box, on every item and in the bag; e.g. "Free shipping across India on orders above ₹1,500. Delivered in 4–7 days."
   payment: "",                        // e.g. "UPI, bank transfer or cash at the shop."
   returns: "",                        // e.g. "Exchange within 3 days if the piece doesn't match the packing video."
-  festival: { key: "karthika", name: "Karthika Deepam", tag: "KARTHIKA", from: "2026-11-10", to: "2026-11-24", offer: 10, offerAbove: 3000, offerFrom: "2026-11-10", offerTo: "2026-11-24", soldFrom: 2999,
-    eye: "Karthigai Deepam · Karthika Pournami", title: "Happy Karthika Deepam", greet: "Shubh Karthika Deepam",
-    msg: "From all of us at Dakshaya: may a thousand lamps light your home with peace, grace and prosperity.",
-    drop: "Our <b>Karthika Deepam Sale</b> is on: 10% off every saree above ₹3,000, till Karthika Pournami, 24 Nov." },
-    // festival look + sale between from and to (India time). key "karthika" = lamps, jasmine, kolam, Arunachala header, no crackers; key "diwali" = marigolds, rangoli, fireworks.
+  festival: { key: "christmas", name: "Christmas", tag: "CHRISTMAS", from: "2026-12-18", to: "2026-12-27",
+    eye: "Season's greetings · 25 December", title: "Merry Christmas", greet: "Season's Greetings",
+    msg: "From all of us at Dakshaya: may your home be filled with starlight, plum cake and the warmth of family this season.",
+    drop: "New pieces every Sunday at 10 AM this season. Find your drape for midnight Mass, Christmas lunch and every party in between." },
+    // festival look + sale between from and to (India time). key "karthika" = lamps, jasmine, kolam, Arunachala header, no crackers; key "christmas" = paper stars, fairy lights, wreaths, church-and-tree header, falling stars; key "diwali" = marigolds, rangoli, fireworks. Add ?fest to a link to preview the look early.
     // offer: % off every in-stock piece priced above offerAbove, from offerFrom to offerTo (or on offerDay only). soldFrom: sold-out pieces from this price show in the sale as "gone".
   announce: { text: "We are live! Now at www.dakshaya.com · Shop online with WhatsApp ordering", until: "2026-12-02T23:59:00+05:30" },  // shown at the top of the site until this time (India time); set text "" to hide
   dispatch: { text: "Orders open now. All dispatches after 15 Nov 26. Offer prices stay as on the day you order.", short: "Order now · Dispatch after 15 Nov · Offer price locked on order day · Shipping extra", until: "2026-11-15T23:59:00+05:30" },  // festive dispatch notice; shown until this time (India time); set text "" to hide
@@ -759,12 +781,15 @@ const queued=x=>x.launch&&Date.now()<launchAt(x.launch);
 const istToday=()=>{const p=istParts();return new Date(Date.UTC(p.y,p.m,p.d)).toISOString().slice(0,10)};
 const isRes=x=>!!x.reserved&&x.stock>0&&(!x.reservedUntil||x.reservedUntil>=istToday());
 /* ===== Diwali ===== */
-const FEST=(()=>{const f=SHOP.festival||{};if(!f.from||!f.to)return null;const p=istParts(),d=new Date(Date.UTC(p.y,p.m,p.d)).toISOString().slice(0,10);return d>=f.from&&d<=f.to?f:null})();
+/* add ?fest to a link to see the festival look before its dates (preview only) */
+const FEST=(()=>{const f=SHOP.festival||{};if(!f.from||!f.to)return null;if(/[?&]fest\b/.test(location.search))return f;const p=istParts(),d=new Date(Date.UTC(p.y,p.m,p.d)).toISOString().slice(0,10);return d>=f.from&&d<=f.to?f:null})();
 /* the festival offer runs on FEST.offerDay only, or from FEST.offerFrom to FEST.offerTo (India time) */
 const DWOFF=(()=>{if(!FEST||!FEST.offer)return 0;const t=istToday();
   if(FEST.offerDay)return t===FEST.offerDay?FEST.offer:0;
   return (!FEST.offerFrom||t>=FEST.offerFrom)&&(!FEST.offerTo||t<=FEST.offerTo)?FEST.offer:0})();
 const FN=FEST?FEST.name:"Festival",FTAG=FEST?(FEST.tag||FEST.name).toUpperCase():"",FKEY=FEST?(FEST.key||"diwali"):"";
+/* lamp-lighting festivals: the card button lights the lamps (Karthika) or paper stars (Christmas) one by one instead of crackers */
+const LIGHTS=FKEY==="karthika"||FKEY==="christmas",XM=FKEY==="christmas",FICON=XM?"⭐":"🪔";
 const OFFEND=FEST?(FEST.offerDay||FEST.offerTo||FEST.to):"";
 const OFFTXT=FEST&&FEST.offerDay?"today only":"till "+(OFFEND?new Date(OFFEND+"T00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short"}):"");
 const reduceMotion=matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -782,6 +807,19 @@ function glitter(ms){
       g.beginPath();g.arc(b.cx,b.cy,3.5,0,7);g.fill()}
     g.globalAlpha=1;
     if(now-t0<ms||bursts.length)requestAnimationFrame(frame);else{cv.style.display="none";g.clearRect(0,0,W,H)}}
+  requestAnimationFrame(frame);
+}
+/* Christmas welcome: a soft fall of gold and white stars (no crackers, skipped with Reduce Motion) */
+function starfall(ms){
+  const cv=document.getElementById("fireworks");if(!cv)return;const g=cv.getContext("2d"),dpr=Math.min(2,devicePixelRatio||1);
+  const W=innerWidth,H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0);cv.style.display="block";
+  const C=["#FFD54F","#FFFFFF","#FFE9A8","#FF8FA8"],n=Math.round(Math.min(90,W/9)),fl=[];
+  for(let i=0;i<n;i++)fl.push({x:Math.random()*W,y:-Math.random()*H*.6,r:2+Math.random()*4,v:1.2+Math.random()*2.2,s:Math.random()*6,c:C[i%4],st:i%3===0});
+  const t0=performance.now();
+  function star5(x,y,r){g.beginPath();for(let i=0;i<10;i++){const a=(-90+i*36)*Math.PI/180,rr=i%2?r*.45:r;g.lineTo(x+rr*Math.cos(a),y+rr*Math.sin(a))}g.closePath();g.fill()}
+  function frame(now){const t=now-t0;g.clearRect(0,0,W,H);g.globalAlpha=t>ms-600?Math.max(0,(ms-t)/600):1;
+    for(const f of fl){f.y+=f.v;f.x+=Math.sin(f.s+t/600)*.6;g.fillStyle=f.c;if(f.st)star5(f.x,f.y,f.r*1.6);else{g.beginPath();g.arc(f.x,f.y,f.r*.6,0,7);g.fill()}}
+    g.globalAlpha=1;if(t<ms)requestAnimationFrame(frame);else{cv.style.display="none";g.clearRect(0,0,W,H)}}
   requestAnimationFrame(frame);
 }
 function fireworks(ms,tapped){
@@ -810,19 +848,33 @@ if(FEST){
   /* festival texts from SHOP.festival */
   (function(){const q=(sel,v,html)=>{const e=document.querySelector(sel);if(e&&v)e[html?"innerHTML":"textContent"]=v};
     q(".fcard .feye",FEST.eye);q("#festTitle",FEST.title);q(".fcard .fmsg",FEST.msg);q("#festDrop",FEST.drop,true);
-    q("#fwmsg span",FEST.greet||FEST.eye);q("#fwmsg b",FEST.title);q("#festShop","Shop the "+FN+" Sale");
-    if(FKEY==="karthika")q("#crackerBtn","Light a lamp")})();
+    q("#fwmsg span",FEST.greet||FEST.eye);q("#fwmsg b",FEST.title);q("#festShop",DWOFF?"Shop the "+FN+" Sale":"Shop for "+FN);
+    if(FKEY==="karthika")q("#crackerBtn","Light a lamp");
+    if(LIGHTS){const k=document.querySelector(".kscene img");if(k)k.src="img/"+FKEY+".svg"}
+    if(XM){q("#crackerBtn","Light the stars");
+      /* paper star lanterns (Kerala / Goa style) instead of diyas, and plum cake with rose cookies instead of laddoos */
+      const SC=[["#E8304E","#FFD54F"],["#FFC233","#C2185B"],["#2FB5C8","#FFD54F"],["#FF5C8A","#FFE14A"],["#1FA35A","#FFD54F"]];
+      const pt=(R,r)=>{let s=[];for(let i=0;i<10;i++){const t=(-90+i*36)*Math.PI/180,rr=i%2?r:R;s.push((32+rr*Math.cos(t)).toFixed(1)+","+(34+rr*Math.sin(t)).toFixed(1))}return s.join(" ")};
+      const d=document.querySelector(".fcard .diyas");if(d)d.innerHTML=SC.map(([c,e],i)=>`<svg class="diya" viewBox="0 0 64 64" aria-hidden="true"><g class="paper" style="animation-delay:${-i*.7}s"><path d="M32 -6 V14" stroke="#FFE2A8" stroke-width="1.2"/><circle class="glow" cx="32" cy="34" r="22" fill="#FFD54F"/><polygon points="${pt(20,8.5)}" fill="${c}" stroke="${e}" stroke-width="1.8" stroke-linejoin="round"/><polygon class="flame" points="${pt(11,4.6)}" fill="#FFF6C8"/><path d="M27 46 q-1 7 -2 13 M32 47 v14 M37 46 q1 7 2 13" stroke="${e}" stroke-width="1.5" fill="none"/></g></svg>`).join("");
+      const sw=document.querySelector(".fcard .sweets");if(sw)sw.innerHTML='<ellipse cx="80" cy="72" rx="74" ry="14" fill="#C9962F"/><ellipse cx="80" cy="68" rx="66" ry="11" fill="#F2C75C"/><path d="M50 40 V62 Q80 72 110 62 V40Z" fill="#5A2A14"/><ellipse cx="80" cy="40" rx="30" ry="8" fill="#FFF8EC"/><path d="M50 40 q3 9 6 3 q3 8 7 2 q3 9 7 3 q4 8 8 2 q3 9 7 3 q4 8 8 2 q3 8 7 1 q2 7 4 2 V40Z" fill="#FFF8EC"/><g fill="#7A3A1A"><circle cx="60" cy="56" r="1.6"/><circle cx="74" cy="60" r="1.6"/><circle cx="90" cy="57" r="1.6"/><circle cx="102" cy="54" r="1.6"/></g><path d="M74 36 q6 -8 12 0 q-6 3 -12 0Z" fill="#1E8A4A"/><path d="M80 37 q8 -7 12 1 q-6 2 -12 -1Z" fill="#2FA35A"/><circle cx="78" cy="35" r="2.4" fill="#E8304E"/><circle cx="82" cy="34" r="2.4" fill="#C2185B"/>'+[[28,58],[132,58]].map(([x,y])=>{let s="";for(let k=0;k<8;k++){const a=k*Math.PI/4;s+=`<circle cx="${(x+Math.cos(a)*8).toFixed(1)}" cy="${(y+Math.sin(a)*5).toFixed(1)}" r="4" fill="#E5A43A" stroke="#B5701E" stroke-width=".8"/>`}return s+`<ellipse cx="${x}" cy="${y}" rx="4" ry="2.6" fill="#F2C75C"/>`}).join("")}
+  })();
   /* decor: marigold strands ending in hanging brass diyas, and rangoli corners */
   (function(){
     /* Karthika: strings of jasmine (malli); Diwali: marigolds */
-    const KT=FKEY==="karthika",MG=KT?["#FFFFFF","#FF7A1A","#FFFFFF","#E91E63"]:["#FF8A00","#FFB300","#FFD000","#F57C00"];
-    function flower(x,y,r,c){if(KT&&c!=="#FFFFFF"){let p="";for(let k=0;k<5;k++){const a=k*Math.PI*2/5;p+=`<circle cx="${(x+Math.cos(a)*r*.42).toFixed(1)}" cy="${(y+Math.sin(a)*r*.42).toFixed(1)}" r="${(r*.42).toFixed(1)}" fill="${c}"/>`}
+    const KT=FKEY==="karthika",MG=XM?["#FF3B5C","#FFD54F","#3DDC84","#FFFFFF"]:KT?["#FFFFFF","#FF7A1A","#FFFFFF","#E91E63"]:["#FF8A00","#FFB300","#FFD000","#F57C00"];
+    function flower(x,y,r,c){
+      /* Christmas: a string of fairy lights (bulb + glow) */
+      if(XM)return `<circle cx="${x}" cy="${y}" r="${(r*1.05).toFixed(1)}" fill="${c}" opacity=".28"/><rect x="${x-2}" y="${y-r*.75}" width="4" height="3" rx="1" fill="#2E4A2E"/><ellipse class="fl" cx="${x}" cy="${y}" rx="${(r*.42).toFixed(1)}" ry="${(r*.58).toFixed(1)}" fill="${c}"/>`;if(KT&&c!=="#FFFFFF"){let p="";for(let k=0;k<5;k++){const a=k*Math.PI*2/5;p+=`<circle cx="${(x+Math.cos(a)*r*.42).toFixed(1)}" cy="${(y+Math.sin(a)*r*.42).toFixed(1)}" r="${(r*.42).toFixed(1)}" fill="${c}"/>`}
         return p+`<circle cx="${x}" cy="${y}" r="${(r*.24).toFixed(1)}" fill="#FFE14A"/>`}
       if(KT){r*=.8;let p="";for(let k=0;k<6;k++){const a=k*Math.PI/3;p+=`<ellipse cx="${(x+Math.cos(a)*r*.45).toFixed(1)}" cy="${(y+Math.sin(a)*r*.45).toFixed(1)}" rx="${(r*.42).toFixed(1)}" ry="${(r*.3).toFixed(1)}" transform="rotate(${(a*57.3).toFixed(0)} ${(x+Math.cos(a)*r*.45).toFixed(1)} ${(y+Math.sin(a)*r*.45).toFixed(1)})" fill="${c}" stroke="#B8AA7E" stroke-width=".9"/>`}
         return p+`<circle cx="${x}" cy="${y}" r="${(r*.26).toFixed(1)}" fill="#E8C64A"/>`}
       let p="";for(let k=0;k<10;k++){const a=k*Math.PI/5;p+=`<circle cx="${(x+Math.cos(a)*r*.55).toFixed(1)}" cy="${(y+Math.sin(a)*r*.55).toFixed(1)}" r="${(r*.5).toFixed(1)}" fill="${c}"/>`}
       return p+`<circle cx="${x}" cy="${y}" r="${(r*.45).toFixed(1)}" fill="#E65100" opacity=".55"/>`}
-    function diya(x,y){return `<g transform="translate(${x} ${y})">
+    /* Christmas: a paper star lantern with tassels at the end of each string */
+    function pstar(x,y){let p=[],q=[];for(let i=0;i<10;i++){const t=(-90+i*36)*Math.PI/180,R=i%2?8:20,r2=i%2?3.6:9;p.push((R*Math.cos(t)).toFixed(1)+","+(R*Math.sin(t)).toFixed(1));q.push((r2*Math.cos(t)).toFixed(1)+","+(r2*Math.sin(t)).toFixed(1))}
+      const c=["#E8304E","#FFC233","#FF5C8A","#2FB5C8"][Math.abs(x+y)%4];
+      return `<g transform="translate(${x} ${y-12})"><circle class="halo" cx="0" cy="0" r="26" fill="url(#dglow)"/><path d="M0 -30 V-18" stroke="#7A4A12" stroke-width="1.2"/><polygon points="${p.join(" ")}" fill="${c}" stroke="#FFE14A" stroke-width="1.6" stroke-linejoin="round"/><polygon class="fl" points="${q.join(" ")}" fill="#FFF6C8"/><path d="M-5 12 q-1 9 -3 16 M0 13 v18 M5 12 q1 9 3 16" stroke="#FFE14A" stroke-width="1.4" fill="none"/></g>`}
+    function diya(x,y){if(XM)return pstar(x,y);return `<g transform="translate(${x} ${y})">
       <circle class="halo" cx="0" cy="-14" r="20" fill="url(#dglow)"/>
       <path d="M-4 -40 L4 -40 M0 -40 V-26" stroke="#B8862B" stroke-width="1.5"/>
       <path d="M-16 -26 Q0 -32 16 -26 L13 -22 H-13 Z" fill="#C9962E"/>
@@ -835,7 +887,7 @@ if(FEST){
       <path d="M-5 12 L0 22 L5 12" fill="#C9962E"/><circle cx="0" cy="24" r="3" fill="#E0B040"/></g>`}
     function strand(len,seed){let s=`<svg width="56" height="${len+70}" viewBox="0 0 56 ${len+70}"><defs><radialGradient id="dglow"><stop offset="0" stop-color="#FFD54F" stop-opacity=".9"/><stop offset="1" stop-color="#FFB300" stop-opacity="0"/></radialGradient></defs>
       <line x1="28" y1="0" x2="28" y2="${len}" stroke="#7A4A12" stroke-width="1.2"/>`;
-      for(let y=14,k=seed;y<len-6;y+=12,k++){s+=flower(28,y,7,MG[k%4]);if(k%5===2)s+=`<path d="M28 ${y+5} q-14 4 -16 14 q10 -2 16 -14Z" fill="#2E7D32"/><path d="M28 ${y+5} q14 4 16 14 q-10 -2 -16 -14Z" fill="#388E3C"/>`}
+      for(let y=14,k=seed;y<len-6;y+=XM?18:12,k++){s+=flower(28,y,7,MG[k%4]);if(k%5===2&&!XM)s+=`<path d="M28 ${y+5} q-14 4 -16 14 q10 -2 16 -14Z" fill="#2E7D32"/><path d="M28 ${y+5} q14 4 16 14 q-10 -2 -16 -14Z" fill="#388E3C"/>`}
       return s+diya(28,len+40)+"</svg>"}
     function side(el,flip){const H=Math.max(600,innerHeight),lens=[.32,.55,.22,.44].map(f=>Math.round(H*f)),xs=[.02,.36,.68,1];
       el.innerHTML=lens.map((L,i)=>`<div class="strand" style="left:calc((100% - 56px) * ${flip?1-xs[i]:xs[i]})">${strand(L,i+(flip?2:0))}</div>`).join("")}
@@ -859,12 +911,19 @@ if(FEST){
       g+=`</g>`;
       for(let k=0;k<8;k++){g+=`<g transform="rotate(${k*45}) translate(0 -82) rotate(${-k*45})"><circle cy="-6" r="10" fill="url(#kg)"/><path d="M-6 0 Q0 6 6 0 Q0 -2 -6 0Z" fill="#C8692E"/><path class="fl" d="M0 -10 Q2.6 -5 0 -2 Q-2.6 -5 0 -10Z" fill="#FFC233"/></g>`}
       return g+`<circle r="7" fill="#FFD24A"/></svg>`}
-    document.querySelectorAll(".drang").forEach(el=>el.innerHTML=KT?kolam():rangoli());
+    /* Christmas: a wreath of pine with berries, gold baubles and a rani-pink silk bow */
+    function wreath(){let g=`<svg viewBox="-100 -100 200 200"><circle r="70" fill="none" stroke="#14532D" stroke-width="34"/>`;
+      for(let k=0;k<54;k++){const a=k*360/54,rr=56+(k%3)*12;g+=`<ellipse cx="0" cy="${-rr}" rx="5" ry="14" fill="${["#1E6E45","#2FA35A","#17603A"][k%3]}" transform="rotate(${a.toFixed(1)}) rotate(${k%2?28:-28} 0 ${-rr})"/>`}
+      g+=`<circle r="70" fill="none" stroke="#E8B33A" stroke-width="1.6" stroke-dasharray="3 7"/>`;
+      for(let k=0;k<12;k++){const a=(k*30+8)*Math.PI/180,rr=k%2?58:82;g+=`<circle cx="${(Math.cos(a)*rr).toFixed(1)}" cy="${(Math.sin(a)*rr).toFixed(1)}" r="${k%3?5:7}" fill="${["#E8304E","#E8B33A","#C2185B"][k%3]}"/>`}
+      for(let k=0;k<8;k++){const a=(k*45+24)*Math.PI/180;g+=`<circle class="fl" cx="${(Math.cos(a)*70).toFixed(1)}" cy="${(Math.sin(a)*70).toFixed(1)}" r="3" fill="#FFF3B0"/>`}
+      return g+`<path d="M0 -70 q-26 -22 -34 -6 q8 14 34 6Z M0 -70 q26 -22 34 -6 q-8 14 -34 6Z" fill="#C2185B" stroke="#E8B33A" stroke-width="2"/><path d="M-4 -68 l-12 30 M4 -68 l12 30" stroke="#C2185B" stroke-width="7" stroke-linecap="round"/><circle cx="0" cy="-70" r="6" fill="#E8B33A"/></svg>`}
+    document.querySelectorAll(".drang").forEach(el=>el.innerHTML=XM?wreath():KT?kolam():rangoli());
   })();
 
   document.getElementById("festive").hidden=false;
   const greetNow=()=>{const m=document.getElementById("fwmsg"),dm=document.getElementById("fwdim");[m,dm].forEach(e=>e.classList.add("on"));requestAnimationFrame(()=>[m,dm].forEach(e=>e.classList.add("show")));setTimeout(()=>[m,dm].forEach(e=>e.classList.remove("show")),1600);setTimeout(()=>[m,dm].forEach(e=>e.classList.remove("on")),2000)};
-  document.getElementById("crackerBtn").addEventListener("click",()=>{if(FKEY==="karthika"){const ds=[...document.querySelectorAll(".fcard .diya")];
+  document.getElementById("crackerBtn").addEventListener("click",()=>{if(LIGHTS){const ds=[...document.querySelectorAll(".fcard .diya")];
     if(ds.every(d=>d.classList.contains("on")))ds.forEach(d=>d.classList.remove("on"));
     ds.forEach((d,i)=>setTimeout(()=>d.classList.add("on"),200+i*380));setTimeout(greetNow,200+ds.length*380+300)}else fireworks(2200,true)});
   document.getElementById("dwgo").addEventListener("click",ev=>{ev.preventDefault();const d=document.getElementById("dwtop");scrollTo({top:d.getBoundingClientRect().top+scrollY-ribH()-document.querySelector(".bar").offsetHeight,behavior:reduceMotion?"auto":"smooth"})});
@@ -873,7 +932,7 @@ if(FEST){
   if(!seen){const m=document.getElementById("fwmsg");
     const dm=document.getElementById("fwdim");
     /* short greeting: a quick burst and "Happy Diwali" for about 2 seconds, once per visit */
-    setTimeout(()=>{if(FKEY!=="karthika")fireworks(1200);{[m,dm].forEach(e=>e.classList.add("on"));requestAnimationFrame(()=>[m,dm].forEach(e=>e.classList.add("show")));setTimeout(()=>[m,dm].forEach(e=>e.classList.remove("show")),1600);setTimeout(()=>[m,dm].forEach(e=>e.classList.remove("on")),2000)}},200)}
+    setTimeout(()=>{if(!LIGHTS)fireworks(1200);else if(XM&&!reduceMotion)starfall(2600);{[m,dm].forEach(e=>e.classList.add("on"));requestAnimationFrame(()=>[m,dm].forEach(e=>e.classList.add("show")));setTimeout(()=>[m,dm].forEach(e=>e.classList.remove("show")),1600);setTimeout(()=>[m,dm].forEach(e=>e.classList.remove("on")),2000)}},200)}
 }
 /* announcement from SHOP.announce: first in the top band and a pill under the shop name, until its time passes */
 const ANNC=(()=>{const a=SHOP.announce||{};return a.text&&(!a.until||Date.now()<new Date(a.until).getTime())?a.text:""})();
@@ -958,7 +1017,7 @@ function edits(){
   /* the Diwali sale sits at the very top of the page, above the greeting card */
   const top=EDITS.filter(e=>e.k==="dwl").map(dwlRow).join(""),rest=EDITS.filter(e=>e.k!=="dwl").map(one).join("");
   const dt=$("#dwtop");if(dt){dt.innerHTML=top?`<div class="wrap">${top}</div>`:"";dt.hidden=!top}
-  const dp=$("#dwpill");if(dp){dp.hidden=!(top&&DWOFF);if(!dp.hidden)$("#dwgo").textContent=`🪔 ${FN} Sale · ${DWOFF}% off sarees above ${inr(FEST.offerAbove||0)} · ${OFFTXT} →`}
+  const dp=$("#dwpill");if(dp){dp.hidden=!(top&&DWOFF);if(!dp.hidden)$("#dwgo").textContent=`${FICON} ${FN} Sale · ${DWOFF}% off sarees above ${inr(FEST.offerAbove||0)} · ${OFFTXT} →`}
   $("#edits").innerHTML=`<div class="wrap">${rest}</div>`;
 }
 function toShop(){const y=document.getElementById("shop").getBoundingClientRect().top+scrollY-document.querySelector(".bar").offsetHeight-ribH();scrollTo({top:y,behavior:"smooth"})}
