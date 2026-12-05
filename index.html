@@ -685,10 +685,10 @@ const SHOP = {
   shipping: "Shipping charges extra.",  // shown in the policy box, on every item and in the bag; e.g. "Free shipping across India on orders above ₹1,500. Delivered in 4–7 days."
   payment: "",                        // e.g. "UPI, bank transfer or cash at the shop."
   returns: "",                        // e.g. "Exchange within 3 days if the piece doesn't match the packing video."
-  festival: { key: "christmas", name: "Christmas", tag: "CHRISTMAS", from: "2026-12-05", to: "2026-12-27",
+  festival: { key: "christmas", name: "Christmas", tag: "CHRISTMAS", from: "2026-12-05", to: "2026-12-27", offer: 10, offerAbove: 3999, offerFrom: "2026-12-05", offerTo: "2026-12-27", soldFrom: 4999,
     eye: "Season's greetings · 25 December", title: "Merry Christmas", greet: "Season's Greetings",
     msg: "From all of us at Dakshaya: may your home be filled with starlight, plum cake and the warmth of family this season.",
-    drop: "New pieces every Sunday at 10 AM this season. Find your drape for midnight Mass, Christmas lunch and every party in between." },
+    drop: "Our <b>Christmas Sale</b> is on: 10% off every ₹4,999 saree, till 27 Dec. New pieces every Sunday at 10 AM, for midnight Mass, Christmas lunch and every party in between." },
     // festival look + sale between from and to (India time). key "karthika" = lamps, jasmine, kolam, Arunachala header, no crackers; key "christmas" = paper stars, fairy lights, wreaths, church-and-tree header, falling stars; key "diwali" = marigolds, rangoli, fireworks. Add ?fest to a link to preview the look early.
     // offer: % off every in-stock piece priced above offerAbove, from offerFrom to offerTo (or on offerDay only). soldFrom: sold-out pieces from this price show in the sale as "gone".
   announce: { text: "We are live! Now at www.dakshaya.com · Shop online with WhatsApp ordering", until: "2026-12-02T23:59:00+05:30" },  // shown at the top of the site until this time (India time); set text "" to hide
